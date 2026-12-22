@@ -1,0 +1,6 @@
+2026-12-22 17:05:01 INFO user=admin ip=192.168.56.10 status=FAILED reason=invalid_password
+2026-12-22 17:05:03 INFO user=admin ip=192.168.56.10 status=FAILED reason=invalid_password
+2026-12-22 17:05:05 INFO user=admin ip=192.168.56.10 status=FAILED reason=invalid_password
+2026-12-22 17:05:07 INFO user=admin ip=192.168.56.10 status=FAILED reason=invalid_password
+2026-12-22 17:05:09 INFO user=kalidass ip=192.168.56.20 status=SUCCESS
+2026-12-22 17:06:12 WARN user=root ip=192.168.56.10 status=PORT_SCAN port=3000

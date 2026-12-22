@@ -1,0 +1,2 @@
+[HIGH ALERT] Brute-Force Suspected from 192.168.56.10 (4 failed logins). Recommendation: Block IP via firewall (ufw) & enable rate limiting.
+[MEDIUM ALERT] Port Scan Detected: 2026-12-22 17:06:12 WARN user=root ip=192.168.56.10 status=PORT_SCAN port=3000. Recommendation: Monitor traffic & close unnecessary ports.
